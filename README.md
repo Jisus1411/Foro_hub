@@ -1,5 +1,7 @@
 # ForoHub API
 
+Importante recuerda que para revizar en postman o insomnia debes tener en cuenta los datos requeridos en el codigo para los http request
+
 API REST desarrollada con Spring Boot 3, JWT y MySQL.
 
 ## Tecnologías
